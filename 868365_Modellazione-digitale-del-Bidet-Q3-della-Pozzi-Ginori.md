@@ -24,3 +24,7 @@ Passare adesso alla creazione del foro di scolo secondario, selezioniamo il poli
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/9.PNG)
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/10.PNG)
 
+Creare ora il foro per il rubinetto, anche stavolta selezionando un poligono, eliminandolo ed estrudendo il bordo e modificandolo fino a farlo diventare di forma esagonale
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/17.PNG)
+
+Aggiustare la forma inserendo dei loop di supporto agli angoli e la modellazione è finita!
