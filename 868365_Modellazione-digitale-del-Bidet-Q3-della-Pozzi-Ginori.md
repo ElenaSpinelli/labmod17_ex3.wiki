@@ -12,6 +12,15 @@ Creiamo ora degli Swift Loop per modificare la forma del box,  e aiutandoci semp
 Prendiamo adesso la faccia superiore del box e selezionando i 3 poligoni come in figura, eliminiamoli e selezionamo il bordo così creato
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/4.PNG)
 
-Adesso scaliamo e muoviamo il bordo estrudendolo (Shift+ scala; Shift+ muovi) per creare una cavita (possiamo aiutarci in questo procedimento tramite il comando Alt+X che renderà il nostro oggetto trasparente permettendoci di vedere la foto retrostante. Creiamo in questo modo una concavità tonda e poi una cilindrica che si congiungerà con il terreno (questa rappresenterà le tubature di scarico)
+Adesso scaliamo e muoviamo il bordo estrudendolo (Shift+ scala; Shift+ muovi) per creare una cavita (possiamo aiutarci in questo procedimento tramite il comando Alt+X che renderà il nostro oggetto trasparente permettendoci di vedere la foto retrostante. Creiamo in questo modo una concavità tonda e poi una cilindrica con una sezione più piccola (questa rappresenterà le tubature di scarico)
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/5.PNG)
 ![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/6.PNG)
+
+Ruotare e spostare estrudendo quest'ultimo condotto fino a farlo coincidere con l'estremo sinistro del box
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/14.PNG)
+
+Passare adesso alla creazione del foro di scolo secondario, selezioniamo il poligono come in foto ed eliminiamolo, selezioniamo ora il bordo creato e estrudendo con scala e muovi, creiamo una cavità rettangolare che arrivi all' estrema sinistra del box
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/7.PNG)
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/9.PNG)
+![](https://raw.githubusercontent.com/ElenaSpinelli/labmod17_ex3/master/img/tutorial/10.PNG)
+
